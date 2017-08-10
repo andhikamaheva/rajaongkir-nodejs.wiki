@@ -4,13 +4,13 @@ RajaOngkir Node.js merupakan Node.js Package yang memudahkan pengembang perangka
 
 # Daftar Isi
 
-* [Instalasi](#installation)
-* [Quick Start](#quick_start)
-* [Penggunaan](#usage)
-* [Pengumuman](#announcements)
-* [Cara Kontribusi](#contribute)
-* [Tentang](#about)
-* [Lisensi](#license)
+* [Instalasi](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Instalasi)
+* [Quick Start](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Quick-Start)
+* [Penggunaan](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Penggunaan)
+* [Pengumuman](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Penggunaan)
+* [Cara Kontribusi](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Quick-Start)
+* [Tentang](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Tentang)
+* [Lisensi](https://github.com/andhikamaheva/rajaongkir-nodejs/wiki/Lisensi)
 
 
 
