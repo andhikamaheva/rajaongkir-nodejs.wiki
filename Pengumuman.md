@@ -1,0 +1,1 @@
+RajaOngkimumr NodeJS masih dalam tahap pengembangan, mungkin semua fitur tidak tercover atau masih terdapat Bug dalam penggunaan API RajaOngkir.com
